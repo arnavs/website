@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sun, 01 Mar 2026 10:17:38 -0500</lastBuildDate>
+			<lastBuildDate>Sat, 28 Nov 2026 14:49:03 -0500</lastBuildDate>
 		
 			<atom:link href="http://arnavsood.com/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ai</title>
+				<link>http://arnavsood.com/ai/</link>
+				<pubDate>Sat, 28 Nov 2026 14:49:03 -0500</pubDate>
+				<guid>http://arnavsood.com/ai/</guid>
+				<description>&lt;p&gt;I&amp;rsquo;m pretty concerned about AI-generated prose seeping into our mental environments and homogenizing how we talk, write, and think. It doesn&amp;rsquo;t use commas quite correctly, for example, as it has no use for breath.&lt;/p&gt;&#xA;&lt;p&gt;A physicist named Antoine Tilloy &lt;a href=&#34;https://atilloy.com/2026/11/16/the-short-age-of-dragon-riders/&#34;&gt;writes&lt;/a&gt;:&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;It is not yet clear how to balance the time spent in front of the screen, actively prompting, with the time spent pondering the output during a walk in the park, to catch up with what the dragon found&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
 			<item>
 				<title>teaching</title>
 				<link>http://arnavsood.com/teaching/</link>
