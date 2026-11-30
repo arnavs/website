@@ -21,4 +21,4 @@ We don't even have the slight mercy of a few months' distance between us and Cla
 
 Siduri tries to coax Gilgamesh away from his past and future terror by asking him to ''bathe away life's dirt in warm drawn waters.'' But there is no dirt permitted inside a data center. Just clean silicon and water, running cold.
 
-> But, nonetheless, I'm afraid I find it all very, very sad that it should end this way, something that began in such glory and noble promise -- Lord Vivec (Warrior-Poet of Morrowind)
+<!-- > But, nonetheless, I'm afraid I find it all very, very sad that it should end this way, something that began in such glory and noble promise -- Lord Vivec (Warrior-Poet of Morrowind) -->
