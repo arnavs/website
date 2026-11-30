@@ -1,0 +1,3 @@
+{{- /* Right-aligned quote attribution. Usage, on its own line inside a blockquote:
+       > {{< attrib "John Steinbeck" >}}   */ -}}
+<p class="attribution">&mdash; {{ .Get 0 | .Page.RenderString }}</p>
