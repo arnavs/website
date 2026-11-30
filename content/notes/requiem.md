@@ -7,7 +7,9 @@ title = "The Beginning of the End"
 
 > ​There is a crime here that goes beyond denunciation. There is a sorrow here that weeping cannot symbolize. There is a failure here that topples all our success. -- John Steinbeck 
 
-> But a planet only months distant from Earth; a species whose average member was a genius and whose geniuses were not understandable by us: bursting from their world, swarming through space, vigorous, eager, jumping in a decade to accomplishments that would take us a century—if we ever succeeded—how could they help but destroy our painfully built civilization? We’d scrap it ourselves, as the primitives of our old days had scrapped their own rich cultures in the overwhelming face of Western society. Our sons would laugh at our shoddy triumphs, go forth to join the high Jorillian adventure, and come back spirit-broken by failure, to build some feeble imitation of an alien way of life and fester in their hopelessness. And so would every other thinking species, unless the Jorillians were merciful enough to leave them alone. -- Poul Anderson
+> But a planet only months distant from Earth; a species whose average member was a genius and whose geniuses were not understandable by us: bursting from their world, swarming through space, vigorous, eager, jumping in a decade to accomplishments that would take us a century—if we ever succeeded—how could they help but destroy our painfully built civilization? 
+>
+> We’d scrap it ourselves, as the primitives of our old days had scrapped their own rich cultures in the overwhelming face of Western society. Our sons would laugh at our shoddy triumphs, go forth to join the high Jorillian adventure, and come back spirit-broken by failure, to build some feeble imitation of an alien way of life and fester in their hopelessness. And so would every other thinking species, unless the Jorillians were merciful enough to leave them alone. -- Poul Anderson
 
 I feel this way about the devaluation of the human mind by the products of the human mind. 
 
