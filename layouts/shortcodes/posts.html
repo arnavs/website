@@ -1,0 +1,6 @@
+{{- /* Lists all posts in content/notes/, newest first. Usage: {{< posts >}} */ -}}
+<ul>
+  {{- range (where site.RegularPages "Section" "notes").ByDate.Reverse }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> ({{ .Date.Format "01/2006" }})</li>
+  {{- end }}
+</ul>

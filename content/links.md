@@ -5,6 +5,10 @@ title = "links"
 
 Some things I think are worth sharing.
 
++ [Dan Quayle's quotes](https://www.bauer.uh.edu/rsusmel/Other/Quayle.htm)
+
+----
+
 + [50 Million Monkeys](https://gwern.net/doc/fiction/science-fiction/1943-jones.pdf)
 + [Blood Brother](https://publish.obsidian.md/tasmin-chu/Attachments/blood-brother_proof.pdf): Tasmin Chu
 + [The Short Age of Dragon Riders](https://atilloy.com/2026/11/16/the-short-age-of-dragon-riders/)

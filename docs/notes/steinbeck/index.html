@@ -1,0 +1,250 @@
+
+
+
+
+<!DOCTYPE HTML>
+<html lang="en-US">
+
+<head>
+  <title>  </title>
+  <link href="https://fonts.googleapis.com/css?family=Neuton|Merriweather:300|Roboto+Mono" rel="stylesheet">
+  <style>
+     
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --link: #00007a;
+      --border: #cccccc;
+      --surface: #f5f5f5;
+      --new: #b64400;
+       
+    }
+
+     
+    html[data-theme="dark"] {
+      --bg: #08080f;
+      --text: #e4e4f0;
+      --link: #4da6ff;
+      --border: #252540;
+      --surface: #10101c;
+      --new: #f56300;
+       
+    }
+
+     
+    html[data-theme="purple"] {
+      --bg: rgb(56, 41, 73);
+      --text: #eee6f7;
+      --link: #4da6ff;
+      --border: #5c4878;
+      --surface: #45335a;
+      --new: #ff9a5c;
+       
+    }
+
+     
+    html[data-theme="brown"] {
+      --bg: rgb(66, 34, 34);
+      --text: #eee6f7;
+      --link: #4da6ff;
+      --border: #5c4878;
+      --surface: #rgb(66, 34, 34);
+      --new: #ff9a5c;
+       
+    }
+
+
+    html,
+    body {
+      background: var(--bg);
+      color: var(--text);
+      transition: background 0.2s, color 0.2s;
+    }
+
+    a {
+      color: var(--link);
+    }
+
+    .nav-button {
+      display: inline;
+      overflow-x: auto;
+      font-size: 95%;
+      font-family: 'Merriweather', serif;
+    }
+
+    p,
+    .ul,
+    .ol,
+    .footnotes,
+    li {
+      max-width: 35em;
+      font-size: 92%;
+      line-height: 145%;
+      font-family: 'Merriweather', serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      margin: 0px;
+      font-family: 'Neuton', serif;
+    }
+
+    code {
+      font-family: 'Roboto Mono';
+    }
+
+     
+    .new {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: var(--new);
+      font-size: 92%;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      margin-left: 0.4em;
+      white-space: nowrap;
+    }
+
+     
+    #theme-switcher {
+      position: fixed;
+      top: 12px;
+      right: 16px;
+      display: flex;
+      gap: 6px;
+      z-index: 9999;
+    }
+
+    #theme-switcher button {
+      background: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: 'Roboto Mono', monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      padding: 4px 9px;
+      cursor: pointer;
+      border-radius: 3px;
+      opacity: 0.6;
+      transition: opacity 0.2s, background 0.2s, color 0.2s, border-color 0.2s;
+    }
+
+    #theme-switcher button:hover {
+      opacity: 1;
+    }
+
+    #theme-switcher button[aria-pressed="true"] {
+      opacity: 1;
+      background: var(--surface);
+      border-color: var(--text);
+      cursor: default;
+    }
+  </style>
+
+  <script>
+    
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) { }
+      if (saved === 'light') return;
+      var themes = ['dark', 'purple', 'brown'];
+      var theme = themes.indexOf(saved) !== -1 ? saved : 'brown';
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+
+</head>
+
+<body>
+
+  <div id="theme-switcher" role="group" aria-label="Color theme">
+    <button type="button" data-theme-choice="light">light</button>
+    <button type="button" data-theme-choice="dark">dark</button>
+    <button type="button" data-theme-choice="purple">purple</button>
+    <button type="button" data-theme-choice="brown">brown</button>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var buttons = document.querySelectorAll('#theme-switcher button');
+      function current() {
+        return root.getAttribute('data-theme') || 'light';
+      }
+      function update() {
+        var active = current();
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-theme-choice') === active ? 'true' : 'false');
+        });
+      }
+      update();
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var choice = b.getAttribute('data-theme-choice');
+          if (choice === 'light') root.removeAttribute('data-theme');
+          else root.setAttribute('data-theme', choice);
+          try { localStorage.setItem('theme', choice); } catch (e) { }
+          update();
+        });
+      });
+    })();
+  </script>
+
+<h2> steinbeck </h2>
+
+<hr>
+
+<blockquote>
+<p>​There is a crime here that goes beyond denunciation. There is a sorrow here that weeping cannot symbolize. There is a failure here that topples all our success. &ndash; John Steinbeck</p>
+</blockquote>
+<blockquote>
+<p>But a planet only months distant from Earth; a species whose average member was a genius and whose geniuses were not understandable by us: bursting from their world, swarming through space, vigorous, eager, jumping in a decade to accomplishments that would take us a century—if we ever succeeded—how could they help but destroy our painfully built civilization? We’d scrap it ourselves, as the primitives of our old days had scrapped their own rich cultures in the overwhelming face of Western society. Our sons would laugh at our shoddy triumphs, go forth to join the high Jorillian adventure, and come back spirit-broken by failure, to build some feeble imitation of an alien way of life and fester in their hopelessness. And so would every other thinking species, unless the Jorillians were merciful enough to leave them alone. &ndash; Poul Anderson</p>
+</blockquote>
+<p>I feel this way about the devaluation of the human mind by the products of the human mind.</p>
+<p>I&rsquo;m not <em>in principle</em> opposed to the emergence of artificial superintelligence. It would be a delight (and sometimes a <a href="https://www.goodreads.com/quotes/10210439-the-avatar-smiled-silkily-as-it-leaned-closer-to-him">terror</a>) to share a planet with a <a href="https://library.uniteddiversity.coop/More_Books_and_Reports/The_Culture_Novels-Iain_M_Bainks-Anarchist_Science_Fiction/iain%20m%20banks%20-%201996%20-%20excession/Iain%20M.%20Banks%20-%20Excession%20v1.0.html">Culture Mind</a>.</p>
+<p>But I feel a keen grief at the destruction. Watching the &lsquo;&lsquo;mountains of our [civilization] slop down into a putrefying ooze, so that a profit can be taken from a [token].&rsquo;&rsquo; <a href="https://web.itu.edu.tr/inceogl4/modernism/lotteryofbabylon.pdf">Borges</a> used to be a linguistic magician; now we see behind the curtain, we know he&rsquo;s a draw from a lower-dimensional latent space called &ldquo;magical realism,&rdquo; spiced with some long-range correlations between the tokens. So we lose the past. And these models are <a href="https://jamesyu.org/award-winning-ai-literature/"><em>better</em></a> at sampling from this distribution than we are. So we surrender the future.</p>
+<p>We don&rsquo;t even have the slight mercy of a few months&rsquo; distance between us and Claude; these geniuses live <a href="https://www.tcdev.de/blog/where-are-claudes-data-centers/">in Indiana</a>. Tireless while we sleep, brightening while we age, their focus undimmed by any pain nor deranged by any pleasure. The <a href="https://en.wikipedia.org/wiki/New_Soviet_man">New Soviet Man</a> lives in a data center; brilliant enough to one-shot our six thousand years of plodding, and solicitous enough to console us about it afterwards.</p>
+<p>Siduri tries to coax Gilgamesh away from his past and future terror by asking him to &lsquo;&lsquo;bathe away life&rsquo;s dirt in warm drawn waters.&rsquo;&rsquo; But there is no dirt permitted inside a data center. Just clean silicon and water, running cold.</p>
+<blockquote>
+<p>But, nonetheless, I&rsquo;m afraid I find it all very, very sad that it should end this way, something that began in such glory and noble promise &ndash; Lord Vivec (Warrior-Poet of Morrowind)</p>
+</blockquote>
+
+
+
+
+<hr>
+<footer>
+  <div class="nav-button">
+    <a href="/">Home</a>
+  </div>
+  <div class="nav-button">
+    <a href="/ai">AI</a>
+  </div>
+  <div class="nav-button">
+    <a href="/notes">Notes</a>
+  </div>
+  <div class="nav-button">
+    <a href="/research">Research</a>
+  </div>
+  <div class="nav-button">
+    <a href="/teaching">Teaching</a>
+  </div>
+  <div class="nav-button">
+    <a href="https://arnavs.github.io/resume/sood-cv.pdf" target="_blank">CV</a>
+  </div>
+  <div class="nav-button">
+    <a href="/writing">Writing</a>
+  </div>
+  <div class="nav-button">
+    <a href="/hikes">Hikes</a>
+  </div>
+  <div class="nav-button">
+    <a href="/links">Links</a>
+  </div>
+</footer>
+</body>
+
+</html>
