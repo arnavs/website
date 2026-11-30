@@ -1,6 +1,6 @@
 +++
 date = 2026-11-30T11:00:34-05:00
-title = "steinbeck"
+title = "The Beginning of the End"
 [blackfriday]
   extensions = ["hardLineBreak"]
 +++
