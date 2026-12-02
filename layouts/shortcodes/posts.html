@@ -1,6 +1,23 @@
-{{- /* Lists all posts in content/notes/, newest first. Usage: {{< posts >}} */ -}}
+{{- /*
+  Lists posts in content/notes/, newest first.
+    {{< posts >}}             all posts
+    {{< posts "pinned" >}}    only posts with `pinned = true` in front matter
+    {{< posts "unpinned" >}}  all other posts
+  Outputs nothing if the selection is empty.
+*/ -}}
+{{- $posts := (where site.RegularPages "Section" "notes").ByDate.Reverse }}
+{{- $which := .Get 0 | default "all" }}
+{{- if eq $which "pinned" }}
+  {{- $posts = where $posts "Params.pinned" true }}
+{{- else if eq $which "unpinned" }}
+  {{- $posts = where $posts "Params.pinned" "!=" true }}
+{{- else if ne $which "all" }}
+  {{- errorf "posts shortcode: unknown option %q in %s (use \"pinned\" or \"unpinned\")" $which .Position }}
+{{- end }}
+{{- with $posts }}
 <ul>
-  {{- range (where site.RegularPages "Section" "notes").ByDate.Reverse }}
+  {{- range . }}
   <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> ({{ .Date.Format "01/2006" }})</li>
   {{- end }}
 </ul>
+{{- end }}

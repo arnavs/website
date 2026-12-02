@@ -5,4 +5,9 @@ title = "notes"
 
 Some thoughts.
 
+<!-- {{< posts "pinned" >}}
+{{< posts "unpinned" >}}
+
+---  -->
+
 {{< posts >}}

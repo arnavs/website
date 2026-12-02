@@ -1,6 +1,7 @@
 +++
 date = 2026-11-30T11:00:34-05:00
 title = "The Beginning of the End"
+pinned = true
 [blackfriday]
   extensions = ["hardLineBreak"]
 +++
