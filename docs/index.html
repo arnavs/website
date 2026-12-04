@@ -7,8 +7,30 @@
 
 <head>
   <title>  </title>
-  <link href="https://fonts.googleapis.com/css?family=Neuton|Merriweather:300|Roboto+Mono" rel="stylesheet">
+  <link rel="preload" href="/fonts/merriweather-300.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+     
+    @font-face {
+      font-family: 'Merriweather';
+      font-weight: 300;
+      font-display: swap;
+      src: url(/fonts/merriweather-300.woff2) format('woff2');
+    }
+
+    @font-face {
+      font-family: 'Neuton';
+      font-weight: 400;
+      font-display: swap;
+      src: url(/fonts/neuton-400.woff2) format('woff2');
+    }
+
+    @font-face {
+      font-family: 'Roboto Mono';
+      font-weight: 400;
+      font-display: swap;
+      src: url(/fonts/roboto-mono-400.woff2) format('woff2');
+    }
+
      
     :root {
       --bg: #ffffff;
