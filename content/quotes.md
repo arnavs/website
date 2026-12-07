@@ -13,7 +13,7 @@ Some quotes.
 
 > Within thirty years, we will have the technological means to create superhuman intelligence. Shortly after, the human era will be ended.
 > 
-> {{attrib "Vernor Vinge (sci-fi author), 1993"}}
+> {{attrib "Vernor Vinge (sci-fi author), 1993" >}}
 
 > I was recently on a tour of Latin America, and the only regret I have was that I didn't study Latin harder in school so I could converse with those people.
 > 
