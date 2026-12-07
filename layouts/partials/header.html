@@ -133,6 +133,24 @@
       text-align: right;
     }
 
+    .attribution-date {
+      display: block;
+      font-size: 75%;
+      opacity: 0.45;
+      margin-top: 0.2em;
+    }
+
+    /* Wide screens: pin the date to the right edge of the page, on the attribution's line
+       (top is left auto, so it keeps its vertical position in the flow). */
+    @media (min-width: 52em) {
+      .attribution-date {
+        display: inline;
+        position: absolute;
+        right: 16px;
+        margin-top: 0.25em;
+      }
+    }
+
     /* ── Theme buttons ── */
     #theme-switcher {
       position: fixed;

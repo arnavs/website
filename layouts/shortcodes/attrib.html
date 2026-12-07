@@ -1,3 +1,6 @@
 {{- /* Right-aligned quote attribution. Usage, on its own line inside a blockquote:
-       > {{< attrib "John Steinbeck" >}}   */ -}}
-<p class="attribution">&mdash; {{ .Get 0 | .Page.RenderString }}</p>
+       > {{< attrib "John Steinbeck" >}}
+       > {{< attrib "John Steinbeck" "2026-12-07" >}}   (optional date added, shown faintly) */ -}}
+<p class="attribution">&mdash; {{ .Get 0 | .Page.RenderString }}
+{{- with .Get 1 }}<span class="attribution-date">{{ time.Format "Jan 2, 2006" (time.AsTime .) }}</span>{{ end -}}
+</p>
