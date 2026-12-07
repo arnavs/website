@@ -7,6 +7,11 @@ title = "quotes"
 
 Some quotes. 
 
+> Take a look at the enclosed bullshit from the AOANL'sA (signal enclosed).
+> 
+> {{< attrib "Iain Banks (_Excession_)" >}}
+
+
 > I was recently on a tour of Latin America, and the only regret I have was that I didn't study Latin harder in school so I could converse with those people.
 > 
 > {{< attrib "J. Danforth Quayle (former US VP)" >}}
