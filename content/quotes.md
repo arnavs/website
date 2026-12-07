@@ -51,7 +51,7 @@ Some quotes.
 > 
 > {{< attrib "Greg Egan (_Luminous_)" >}}
 
-> The Empire I remember never surrendered
+> The Empire I remember never surrendered.
 > 
 > {{< attrib "Ulfric Stormcloak (Jarl of Windhelm)" >}}
 
@@ -62,3 +62,7 @@ Some quotes.
 > And Morgoth came. 
 > 
 > {{< attrib "Tolkien (_Quenta Silmarillion_)" >}}
+
+> It was the best-cooked food she had ever tasted, the product of simple ingredients and of an unusual skill
+> 
+> {{< attrib "Ayn Rand (_Atlas Shrugged_)" >}}
