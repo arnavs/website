@@ -1,0 +1,50 @@
++++
+date = 2026-12-07T16:03:08-05:00
+title = "quotes"
+[blackfriday]
+  extensions = ["hardLineBreak"]
++++
+
+Some quotes. 
+
+> I was recently on a tour of Latin America, and the only regret I have was that I didn't study Latin harder in school so I could converse with those people.
+> 
+> {{< attrib "J. Danforth Quayle (former US VP)" >}}
+
+> But, nonetheless, I'm afraid I find it all very, very sad that it should end this way, something that began in such glory and noble promise
+> 
+> {{< attrib "Vivec (Warrior-Poet of Morrowind)" >}}
+
+> In 1859, the man who in terror and glory would be known as Billy the Kid was born in a basement lodging in New York City. They say it was a worn-out Irish womb that bore him...
+> 
+> {{< attrib "J.L. Borges (_A Universal History of Iniquity_)" >}}
+
+> ...the sky the pinkish color of a leopard's gums; then the clouds of smoke that rusted the iron of the nights...
+> 
+> {{< attrib "J.L. Borges (_The Circular Ruins_)" >}}
+
+> If something cannot go on forever, it will stop. 
+> 
+> {< attrib "Herb Stein (economist)" >}
+
+
+> The market’s clock speed is laughable. It computes at the rate of a babushka in a headscarf.
+> 
+> {{< attrib "Francis Spufford (_Red Plenty_)" >}}
+
+> It was the last thing in the room that made sense. The seconds tugged and dragged at it as it passed – they were viscous gulfs, they were treacly hectares of wasteland, they were wet mouths – but it went on moving.
+> 
+> {{< attrib "Francis Spufford (_Red Plenty_)" >}}
+
+> [The] military uniforms melting into tailored grey and silver: and faces, faces the length of the car, relaxing, losing the worry lines and the hungry looks and all the assorted toothmarks of necessity. He could help to do that. He could help to make it happen, three extra percent at a time, though he already understood that it would take a huge quantity of work to compose the necessary dynamic models. It might be a lifetime’s work. But he could do it. He could tune up the whole Soviet orchestra, if they’d let him.
+> 
+> {{< attrib "Francis Spufford (_Red Plenty_)" >}}
+
+> China itself was reaching the cusp of its decades-long transition from brutal totalitarian communism to brutal totalitarian capitalism: a slow seamless morph from Mao to Pinochet
+> 
+> {{< attrib "Greg Egan (_Luminous_)" >}}
+
+
+
+
+
