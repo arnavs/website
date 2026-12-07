@@ -39,7 +39,7 @@ Some quotes.
 > 
 > {{< attrib "Francis Spufford (_Red Plenty_)" >}}
 
-> It was the last thing in the room that made sense. The seconds tugged and dragged at it as it passed – they were viscous gulfs, they were treacly hectares of wasteland, they were wet mouths – but it went on moving.
+> [The clock hand] was the last thing in the room that made sense. The seconds tugged and dragged at it as it passed – they were viscous gulfs, they were treacly hectares of wasteland, they were wet mouths – but it went on moving.
 > 
 > {{< attrib "Francis Spufford (_Red Plenty_)" >}}
 
