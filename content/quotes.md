@@ -25,7 +25,7 @@ Some quotes.
 
 > If something cannot go on forever, it will stop. 
 > 
-> {< attrib "Herb Stein (economist)" >}
+> {{< attrib "Herb Stein (economist)" >}}
 
 > The market’s clock speed is laughable. It computes at the rate of a babushka in a headscarf.
 > 
