@@ -40,7 +40,7 @@ Some quotes.
 > 
 > {{< attrib "Francis Spufford (_Red Plenty_)" >}}
 
-> [The] military uniforms melting into tailored grey and silver: and faces, faces the length of the car, relaxing, losing the worry lines and the hungry looks and all the assorted toothmarks of necessity. He could help to do that. He could help to make it happen, three extra percent at a time, though he already understood that it would take a huge quantity of work to compose the necessary dynamic models. It might be a lifetime’s work. But he could do it. He could tune up the whole Soviet orchestra, if they’d let him.
+> [The] military uniforms melting into tailored grey and silver: and faces, faces the length of the car, relaxing, losing the worry lines and the hungry looks and all the assorted toothmarks of necessity... [Kantorovich] could help to make it happen, three extra percent at a time... He could tune up the whole Soviet orchestra, if they’d let him.
 > 
 > {{< attrib "Francis Spufford (_Red Plenty_)" >}}
 
