@@ -15,13 +15,13 @@ Some quotes.
 > 
 > {{attrib "Vernor Vinge (sci-fi author), 1993" >}}
 
-> I was recently on a tour of Latin America, and the only regret I have was that I didn't study Latin harder in school so I could converse with those people.
-> 
-> {{< attrib "J. Danforth Quayle (former US VP)" >}}
-
 > But, nonetheless, I'm afraid I find it all very, very sad that it should end this way, something that began in such glory and noble promise
 > 
 > {{< attrib "Vivec (Warrior-Poet of Morrowind)" >}}
+
+> I was recently on a tour of Latin America, and the only regret I have was that I didn't study Latin harder in school so I could converse with those people.
+> 
+> {{< attrib "J. Danforth Quayle (former US VP)" >}}
 
 > In 1859, the man who in terror and glory would be known as Billy the Kid was born in a basement lodging in New York City. They say it was a worn-out Irish womb that bore him...
 > 
