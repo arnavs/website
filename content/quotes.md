@@ -27,7 +27,6 @@ Some quotes.
 > 
 > {< attrib "Herb Stein (economist)" >}
 
-
 > The market’s clock speed is laughable. It computes at the rate of a babushka in a headscarf.
 > 
 > {{< attrib "Francis Spufford (_Red Plenty_)" >}}
