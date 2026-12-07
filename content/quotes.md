@@ -13,7 +13,7 @@ Some quotes.
 
 > Within thirty years, we will have the technological means to create superhuman intelligence. Shortly after, the human era will be ended.
 > 
-> {{attrib "Vernor Vinge (sci-fi author), 1993" >}}
+> {{< attrib "Vernor Vinge (sci-fi author), 1993" >}}
 
 > But, nonetheless, I'm afraid I find it all very, very sad that it should end this way, something that began in such glory and noble promise
 > 
