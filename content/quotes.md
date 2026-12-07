@@ -55,7 +55,8 @@ Some quotes.
 > 
 > {{< attrib "Ulfric Stormcloak (Jarl of Windhelm)" >}}
 
-> He passed over Dor-nu-Fauglith like a wind amid the dust, and all that beheld his onset fled in amaze, thinking that Oromë himself was come: for a great madness of rage was upon him, so that his eyes shone like the eyes of the Valar. Thus he came alone to Angband's gates, and he sounded his horn, and smote once more upon the brazen doors, and challenged Morgoth to come forth to single combat. 
+> He passed over Dor-nu-Fauglith like a wind amid the dust, and all that beheld his onset fled in amaze, thinking that Oromë himself was come: for a great madness of rage was upon him, so that his eyes shone like the eyes of the Valar. 
+> Thus he came alone to Angband's gates, and he sounded his horn, and smote once more upon the brazen doors, and challenged Morgoth to come forth to single combat. 
 > And Morgoth came. 
 > 
 > {{< attrib "Tolkien (_Quenta Silmarillion_)" >}}
