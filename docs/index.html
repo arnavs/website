@@ -153,6 +153,37 @@
     }
 
      
+    body {
+      margin: 0;
+      height: 100vh;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .page-header {
+      flex: none;
+      padding: 8px 8px 0;
+    }
+
+    .page-header hr {
+      margin-bottom: 0;
+    }
+
+    .page-body {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+       
+      position: relative;
+      padding: 8px;
+    }
+
+    .page-header + .page-body {
+      padding-top: 0;
+    }
+
+     
     #theme-switcher {
       position: fixed;
       top: 12px;
@@ -238,6 +269,7 @@
     })();
   </script>
 
+<div class="page-body">
 <div class="homepage-content">
     
     <p>I&rsquo;m a PhD student in economics at Carnegie Mellon. I am also at <a href="https://www.reveliolabs.com">Revelio Labs</a> as a data scientist.</p>
@@ -292,6 +324,7 @@
     <a href="/quotes">Quotes</a>
   </div>
 </footer>
+</div>
 </body>
 
 </html>

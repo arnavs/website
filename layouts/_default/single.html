@@ -2,9 +2,12 @@
 
 {{ partial "header.html" }}
 
-<h2> {{ .Title }} </h2>
+<header class="page-header">
+  <h2> {{ .Title }} </h2>
+  <hr>
+</header>
 
-<hr>
+<div class="page-body">
 
 {{ .Content }}
 

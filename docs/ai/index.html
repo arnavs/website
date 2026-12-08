@@ -153,6 +153,37 @@
     }
 
      
+    body {
+      margin: 0;
+      height: 100vh;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .page-header {
+      flex: none;
+      padding: 8px 8px 0;
+    }
+
+    .page-header hr {
+      margin-bottom: 0;
+    }
+
+    .page-body {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+       
+      position: relative;
+      padding: 8px;
+    }
+
+    .page-header + .page-body {
+      padding-top: 0;
+    }
+
+     
     #theme-switcher {
       position: fixed;
       top: 12px;
@@ -237,9 +268,12 @@
     })();
   </script>
 
-<h2> ai </h2>
+<header class="page-header">
+  <h2> ai </h2>
+  <hr>
+</header>
 
-<hr>
+<div class="page-body">
 
 <p>I&rsquo;m pretty concerned about AI-generated prose seeping into our mental environments and homogenizing how we talk, write, and think. It doesn&rsquo;t use commas quite correctly, for example, as it has no use for breath.</p>
 <p>A physicist named Antoine Tilloy <a href="https://atilloy.com/2026/11/16/the-short-age-of-dragon-riders/">writes</a>:</p>
@@ -290,6 +324,7 @@
     <a href="/quotes">Quotes</a>
   </div>
 </footer>
+</div>
 </body>
 
 </html>
