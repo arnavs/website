@@ -5,8 +5,6 @@ title = "quotes"
   extensions = ["hardLineBreak"]
 +++
 
-Some quotes. 
-
 > Take a look at the enclosed bullshit from the AOANL'sA (signal enclosed).
 > 
 > {{< attrib "Iain Banks (_Excession_)" "2026-12-07" >}}

@@ -3,8 +3,6 @@ date = "2017-12-06T18:28:16-05:00"
 title = "links"
 +++
 
-Some things I think are worth sharing.
-
 + [Dan Quayle's quotes](https://www.bauer.uh.edu/rsusmel/Other/Quayle.htm)
 
 ----
