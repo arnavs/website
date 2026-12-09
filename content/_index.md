@@ -22,5 +22,5 @@ Before CMU, I was a lead dev at [QuantEcon](https://quantecon.org), where I crea
 
 * Office: Tepper 4218B
 
-* Spotify{{< new >}}(new){{< /new >}}: [here](https://open.spotify.com/user/t402ygqyqb6tvhah91568t8aa?si=0c1bd2e6e25d4856).
+<!-- * Spotify{{< new >}}(new){{< /new >}}: [here](https://open.spotify.com/user/t402ygqyqb6tvhah91568t8aa?si=0c1bd2e6e25d4856). -->
 
