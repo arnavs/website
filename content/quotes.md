@@ -29,6 +29,10 @@ title = "quotes"
 > 
 > {{< attrib "J.L. Borges (_The Circular Ruins_)" "2026-12-07" >}}
 
+> In a hallway I saw a sign with an arrow pointing the way, and I was struck by the thought that that inoffensive symbol had once been a thing of iron, an inexorable, mortal projectile that had penetrated the flesh of men and lions and clouded the sun of Thermopylae and bequeathed to Harald Sigurdson, for all time, six feet of English earth.
+> 
+> {{< attrib "J.L. Borges (_Mutations_)" "2026-12-14" >}}
+
 > If something cannot go on forever, it will stop. 
 > 
 > {{< attrib "Herb Stein (economist)" "2026-12-07" >}}
