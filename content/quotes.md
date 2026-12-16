@@ -17,7 +17,7 @@ title = "quotes"
 > 
 > {{< attrib "Vivec (Warrior-Poet of Morrowind)" "2026-12-07" >}}
 
-> I was recently on a tour of Latin America, and the only regret I have was that I didn't study Latin harder in school so I could converse with those people.
+> I stand by all the misstatements that I've made
 > 
 > {{< attrib "J. Danforth Quayle (former US VP)" "2026-12-07" >}}
 
