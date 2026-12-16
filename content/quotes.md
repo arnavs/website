@@ -33,6 +33,10 @@ title = "quotes"
 > 
 > {{< attrib "J.L. Borges (_Mutations_)" "2026-12-14" >}}
 
+> The leopard did not know, could not know, that it yearned for love and cruelty and the hot pleasure of tearing flesh and a breeze with the scent of deer, but something inside it was suffocating and howling in rebellion
+> 
+> {{< attrib "J.L. Borges (_Mutations_)" "2026-12-15" >}}
+
 > If something cannot go on forever, it will stop. 
 > 
 > {{< attrib "Herb Stein (economist)" "2026-12-07" >}}
